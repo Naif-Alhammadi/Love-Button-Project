@@ -1,0 +1,124 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    cursor: url("/AddingIMg/curserNe2.png") ,auto ; 
+    height: 100vh;
+    background-color: rgb(184, 101, 115);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    flex-direction: column;
+}
+.IK{
+
+    position: relative;
+    top: 30px;
+    text-align: center;
+    font-size: 30px;
+    z-index: 2;
+}
+.ReIK{
+    display: none;
+}
+main section .vid{
+    width: 500px;
+    height: 300px;
+    z-index: -1;
+}
+.tex{
+    position: relative;
+    top: 30px;
+    text-align: center;
+    font-size: 30px;
+    z-index: 2;
+}
+.te{
+    display: none;
+}
+button{
+    cursor: pointer;
+    border: 10px solid rgb(153, 74, 74);
+    background-color:rgb(153, 74, 74);
+    font-weight: bold;
+    margin: 20px 20px 0 20px;
+    border-radius: 10px;
+    color: rgb(92, 23, 23);
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    transition: 0.4s;
+    font-size: 14px;
+}
+.butt1{
+    display: none;
+}
+.butt2{
+    display: none;
+}
+.butt3{
+    display: none;
+}
+.butt4{
+    display: none;
+}
+.butt5{
+    display: none;
+}
+.butt6{
+    display: none;
+}
+.Yes2 {
+    padding: 30px;
+}
+.Yes3 {
+    padding: 70px;
+}
+.Yes4 {
+    padding: 100px;
+}
+.Yes5 {
+    padding: 120px;
+}
+.Yes6 {
+    padding: 150px;
+}
+.No2 {
+  
+    font-size: 12px;
+}
+.No3 {
+    font-size: 10px;
+}
+.No4 {
+ 
+    font-size: 8px;
+}
+.No5 {
+        font-size: 6px;
+}
+.No6 {
+    font-size: 3px;
+    display: none;
+}
+.No:hover{
+    border: 10px solid black;
+
+}
+.Yes:hover{
+    border: 10px solid black;
+}
+footer{
+    position: relative;
+    top:20px;
+    background-color: antiquewhite;
+    width: 50%;
+    text-align: center;
+    border-radius: 5px;
+    font-family: serif;
+    font-style: italic;
+    font-weight: 600;
+
+}
